@@ -28,3 +28,7 @@ Open items are not guessed in code. Each lives behind a config value, flag or TO
 | Date | Decision | Reason |
 |---|---|---|
 | 8 Dec 2026 | Brief saved to `docs/BRIEF.md`; work proceeds milestone by milestone with go-ahead between each | Brief section 14 |
+| 8 Dec 2026 | One Firebase project shared by staging and production | Client choice. Staging and prod data are separated by API environment and MongoDB database, not by Firebase project. Test users and admin claims will exist in the same user pool as real users. |
+| 8 Dec 2026 | iOS bundle ID and Android package name: `za.co.fantoflame.utilityauditpro` | Client choice |
+| 8 Dec 2026 | Repo stays in the OneDrive project folder, under git on `main` | Client choice. Risk: OneDrive may lock `node_modules`/build files; pause sync or exclude those folders if builds fail. |
+| 8 Dec 2026 | Flutter 3.47.0 stable installed at `C:\src\flutter` | Needed for M1 |
