@@ -1,0 +1,34 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*serviceAccount*.json
+*-firebase-adminsdk-*.json
+
+# Node
+node_modules/
+npm-debug.log*
+coverage/
+
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+*.iml
+.idea/
+app/ios/Pods/
+app/android/.gradle/
+app/android/local.properties
+app/android/key.properties
+*.jks
+*.keystore
+
+# Eval sample bills contain personal data
+api/eval/samples/**
+!api/eval/samples/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
