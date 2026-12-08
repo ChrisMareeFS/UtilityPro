@@ -1,0 +1,58 @@
+[
+  {
+    "metro": "buffalo-city",
+    "name": "Buffalo City Metropolitan Municipality",
+    "province": "Eastern Cape",
+    "valuationObjectionWindow": null,
+    "notes": "The valuation objection window was not in the legacy data."
+  },
+  {
+    "metro": "city-of-cape-town",
+    "name": "City of Cape Town",
+    "province": "Western Cape",
+    "valuationObjectionWindow": null,
+    "notes": "The valuation objection window was not in the legacy data."
+  },
+  {
+    "metro": "city-of-ekurhuleni",
+    "name": "City of Ekurhuleni",
+    "province": "Gauteng",
+    "valuationObjectionWindow": null,
+    "notes": "The valuation objection window was not in the legacy data."
+  },
+  {
+    "metro": "city-of-johannesburg",
+    "name": "City of Johannesburg",
+    "province": "Gauteng",
+    "valuationObjectionWindow": null,
+    "notes": "The valuation objection window was not in the legacy data."
+  },
+  {
+    "metro": "city-of-tshwane",
+    "name": "City of Tshwane",
+    "province": "Gauteng",
+    "valuationObjectionWindow": null,
+    "notes": "The valuation objection window was not in the legacy data."
+  },
+  {
+    "metro": "ethekwini",
+    "name": "eThekwini Metropolitan Municipality",
+    "province": "KwaZulu-Natal",
+    "valuationObjectionWindow": null,
+    "notes": "The valuation objection window was not in the legacy data."
+  },
+  {
+    "metro": "mangaung",
+    "name": "Mangaung Metropolitan Municipality",
+    "province": "Free State",
+    "valuationObjectionWindow": null,
+    "notes": "The valuation objection window was not in the legacy data."
+  },
+  {
+    "metro": "nelson-mandela-bay",
+    "name": "Nelson Mandela Bay Metropolitan Municipality",
+    "province": "Eastern Cape",
+    "valuationObjectionWindow": null,
+    "notes": "The valuation objection window was not in the legacy data."
+  }
+]

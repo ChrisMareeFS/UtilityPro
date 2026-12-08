@@ -28,6 +28,13 @@ npm run dev
 
 `npm run dev` loads `api/.env` and listens on port 3000.
 
+Rebuild the tariff seed from the legacy files, then load it into MongoDB:
+
+```powershell
+npm run build:seed
+npm run seed
+```
+
 On some Windows networks Node cannot resolve Atlas SRV records. If `/health` reports `mongo: error` with `querySrv ECONNREFUSED`, set `DNS_SERVERS=8.8.8.8,1.1.1.1` in `api/.env`.
 
 - `GET /health` shows whether MongoDB, Firebase Admin and Sentry are configured. It does not require a sign-in token, so a process monitor can call it.

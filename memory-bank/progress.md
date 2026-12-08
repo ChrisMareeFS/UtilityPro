@@ -1,11 +1,11 @@
 # Progress
 
 ## Status
-M1 scaffold is built and checked. Waiting on a Firebase project before sign-in can be wired.
+M2 is done. Models, seed data and the tariff engine are in place, and `uap_dev` has been seeded. M3 has not started.
 
 ## Milestones
 - [x] M1 Scaffold
-- [ ] M2 Data and tariff engine
+- [x] M2 Data and tariff engine
 - [ ] M3 Upload and extraction
 - [ ] M4 Audit and chat
 - [ ] M5 Outputs
@@ -21,6 +21,6 @@ M1 scaffold is built and checked. Waiting on a Firebase project before sign-in c
 - API tests for the unconfigured process. Live `/health` confirmed `mongo: connected` against Atlas `uap_dev`.
 
 ## Known issues / blockers
-- No Firebase project for this app yet. Do not reuse the Farmspace `google-services.json` files.
-- No `/legacy` source yet (needed for M2 seed data).
+- Firebase Admin is configured, the Flutter apps are registered, and email-link plus anonymous sign-in are enabled.
+- Tshwane rates reduction is still unchecked: the old code says R150 000 (verified on a Feb 2025 statement) and the build brief says that is likely R250 000. Johannesburg residential exemption is R200 000 in the old code and should be confirmed as R300 000 against the 2026/27 policy. Neither is marked checked.
 - This Windows DNS setup needs `DNS_SERVERS` in `api/.env` for Atlas SRV lookups.

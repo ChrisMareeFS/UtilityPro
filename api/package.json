@@ -9,7 +9,9 @@
   "scripts": {
     "start": "node --env-file=.env --import ./src/instrument.js src/index.js",
     "dev": "node --watch --env-file=.env --import ./src/instrument.js src/index.js",
-    "test": "node --test"
+    "test": "node --test",
+    "build:seed": "node --experimental-strip-types seed/build-seed.js",
+    "seed": "node --env-file=.env src/scripts/seed.js"
   },
   "dependencies": {
     "@sentry/node": "^11.24.0",
