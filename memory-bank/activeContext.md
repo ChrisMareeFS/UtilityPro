@@ -1,19 +1,14 @@
 # Active context
 
 ## Current focus
-Planning. Brief saved; milestone plan and M1 blocking questions sent to the user. Waiting for go-ahead before M1.
+M1 scaffold is in the working tree. Firebase for this product is still missing, so sign-in is a placeholder.
 
 ## Recent changes
-- 8 Dec 2026: created `docs/BRIEF.md`, `docs/DECISIONS.md`, memory bank. Workspace was empty (no git, no /legacy).
-
-- 8 Dec 2026: user answered M1 questions (install Flutter: done; keep folder in OneDrive under git: done; create new GitHub repo: owner TBC; one Firebase project; bundle ID za.co.fantoflame.utilityauditpro).
-
-- 8 Dec 2026: Mongo = Atlas cluster utilitypro1; URI in git-ignored api/.env (MONGODB_DB=uap_dev). Remote origin = github.com/ChrisMareeFS/UtilityPro; push denied for ChrisAFN (needs collaborator access or `gh auth login` as ChrisMareeFS).
-
-- 8 Dec 2026: pushed to origin/main. Repo-local credential helper in .git/config fetches `gh auth token -u ChrisMareeFS`, so this repo always pushes as ChrisMareeFS while gh's global active account stays ChrisAFN. (gh's own git-credential helper ignores the username and uses the active account.)
+- 8 Dec 2026: Flutter shell and Express API scaffolded. Atlas `uap_dev` connects when `DNS_SERVERS` is set. API tests and Flutter widget tests pass. `flutter analyze` is clean.
+- Package and bundle id: `za.co.fantoflame.utilityauditpro`.
+- Assistant name constant: `kAssistantName` in `app/lib/config/app_config.dart`, and `ASSISTANT_NAME` in the API config (default "Utility Audit AI").
+- GitHub: `ChrisMareeFS/UtilityPro` on `main`. This repo pushes as ChrisMareeFS via the local credential helper. The global `gh` account stays ChrisAFN.
 
 ## Next steps
-- Receive Firebase service account JSON + app registration (see instructions given to user).
-- Still waiting for go-ahead on M1.
-- Receive MongoDB and Firebase details from the user (they said these are coming).
-- On go-ahead: M1 scaffold (monorepo, Flutter shell, Express API, Mongo, Firebase token verify, Sentry, env, health, README).
+- Firebase service account JSON, project ID, email-link and anonymous sign-in, then `flutterfire configure`.
+- M2 after go-ahead: models, seed data (needs `/legacy`), tariff engine and tests.

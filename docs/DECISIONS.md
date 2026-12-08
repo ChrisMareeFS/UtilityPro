@@ -18,11 +18,10 @@ Open items are not guessed in code. Each lives behind a config value, flag or TO
 
 ## Pending inputs
 
-- MongoDB: received (Atlas), stored in git-ignored `api/.env`.
-- Firebase project and service account details: to be supplied.
-- GitHub push access: local `gh` is signed in as `ChrisAFN`, which cannot push to `ChrisMareeFS/UtilityPro`.
-- Legacy Lovable source for `/legacy`: not yet in the workspace.
-- Sample municipal bills for the eval harness: Ben and Johan to supply.
+- MongoDB: received (Atlas), stored in git-ignored `api/.env`. Confirmed connecting to `uap_dev` on 8 Dec 2026.
+- Firebase project and service account details: still to be supplied. The API starts without them and reports `firebase: not_configured`.
+- Legacy Lovable source for `/legacy`: not yet in the workspace. Needed for M2 seed data.
+- Sample municipal bills for the eval harness: Ben and Johan to supply. Needed for M3.
 
 ## Made
 
@@ -32,6 +31,8 @@ Open items are not guessed in code. Each lives behind a config value, flag or TO
 | 8 Dec 2026 | One Firebase project shared by staging and production | Client choice. Staging and prod data are separated by API environment and MongoDB database, not by Firebase project. Test users and admin claims will exist in the same user pool as real users. |
 | 8 Dec 2026 | iOS bundle ID and Android package name: `za.co.fantoflame.utilityauditpro` | Client choice |
 | 8 Dec 2026 | Repo stays in the OneDrive project folder, under git on `main` | Client choice. Risk: OneDrive may lock `node_modules`/build files; pause sync or exclude those folders if builds fail. |
-| 8 Dec 2026 | Flutter 3.47.0 stable installed at `C:\src\flutter` | Needed for M1 |
+| 8 Dec 2026 | Flutter stable installed at `C:\src\flutter`. `flutter doctor` reports 3.50.2 after the licence step | Needed for M1 |
+| 8 Dec 2026 | `GET /health` and `GET /api/config` do not require a Firebase token. Every other `/api` route does | A process monitor cannot send a user token. `/api/config` only returns the assistant name, price and escalation wait |
+| 8 Dec 2026 | Optional `DNS_SERVERS` for Atlas SRV lookups | Node on this Windows network returns `querySrv ECONNREFUSED` with the default DNS. Public DNS connects. Not required on networks where SRV lookups already work |
 | 8 Dec 2026 | Database is MongoDB Atlas (cluster `utilitypro1`), not DigitalOcean managed MongoDB as in the brief | Client supplied Atlas credentials. Mongoose usage is identical. Separate databases per environment via `MONGODB_DB` (e.g. `uap_dev`, `uap_staging`, `uap_production`). Atlas network access list must allow the Droplet IP before deploy. |
 | 8 Dec 2026 | GitHub repo: `ChrisMareeFS/UtilityPro` | Client supplied |

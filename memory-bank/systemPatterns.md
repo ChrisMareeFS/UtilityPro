@@ -1,6 +1,7 @@
 # System patterns
 
 - Monorepo: `/app` (Flutter incl. admin), `/api` (Express, ESM JS), `/docs`, `/legacy` (read-only).
+- Flutter web uses path URLs (`usePathUrlStrategy`), so routes are `/pricing` rather than `/#/pricing`.
 - API verifies Firebase ID token on every request (firebase-admin); roles via custom claims (`admin`).
 - Deterministic tariff engine in `api/src/tariffs`; AI only explains engine output.
 - Tariffs/bylaws/contacts/metroSettings are versioned Mongo data with source + lastCheckedAt.
